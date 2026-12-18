@@ -16,20 +16,15 @@ Capacitor 8 плагин для смены иконки приложения MyB
 
 ## Установка
 
-```bash
-# в папке плагина
-cd D:/owen_project/bm_app_icon
-npm install
-npm pack                      # -> bm-app-icon-1.0.0.tgz (сборка dist выполнится автоматически)
+В проекте приложения:
 
-# в проекте приложения
-cd D:/job_repo/new_app/MyBabilonApp
-npm install D:/owen_project/bm_app_icon/bm-app-icon-1.0.0.tgz --legacy-peer-deps
+```bash
+npm install bm-app-icon
 npx cap sync
 ```
 
-Для разработки можно поставить ссылкой: `npm install D:/owen_project/bm_app_icon --legacy-peer-deps`
-(тогда в плагине нужно выполнить `npm run build` после каждого изменения TS).
+Если npm падает с ошибкой `ERESOLVE` из-за peer-зависимостей других пакетов приложения,
+добавьте `--legacy-peer-deps`.
 
 ---
 
